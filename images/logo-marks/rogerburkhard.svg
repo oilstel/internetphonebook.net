@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rechteck_1" data-name="Rechteck 1" width="500" height="500" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-Benutzerdefiniertes_Format_1">
+      <rect width="500" height="500"/>
+    </clipPath>
+  </defs>
+  <g id="Benutzerdefiniertes_Format_1" data-name="Benutzerdefiniertes Format – 1" clip-path="url(#clip-Benutzerdefiniertes_Format_1)">
+    <g id="Gruppe_2" data-name="Gruppe 2">
+      <g id="Gruppe_1" data-name="Gruppe 1" clip-path="url(#clip-path)">
+        <path id="Pfad_3" data-name="Pfad 3" d="M390.2,143.482c136.257,0,246.715,110.458,246.715,246.715S526.454,636.912,390.2,636.912,143.482,526.454,143.482,390.2,253.94,143.482,390.2,143.482Z" transform="translate(-301.822 250.001) rotate(-45)" fill="none" stroke="#000" stroke-width="8.105"/>
+        <path id="Pfad_1" data-name="Pfad 1" d="M308.52,278.074a135.693,135.693,0,0,1,0,271.386" transform="translate(-58.52 -52.745)" fill="none" stroke="#000" stroke-miterlimit="10" stroke-width="8.105"/>
+        <line id="Linie_1" data-name="Linie 1" y1="493.432" transform="translate(250 3.284)" fill="none" stroke="#000" stroke-miterlimit="10" stroke-width="8.105"/>
+        <path id="Pfad_2" data-name="Pfad 2" d="M393.466,36.5v195.54H171.637V36.5" transform="translate(-32.556 -6.924)" fill="none" stroke="#000" stroke-miterlimit="10" stroke-width="8.105"/>
+        <line id="Linie_2" data-name="Linie 2" x1="186.326" y2="186.317" transform="translate(63.674 225.329)" fill="none" stroke="#000" stroke-miterlimit="10" stroke-width="8.105"/>
+      </g>
+    </g>
+  </g>
+</svg>
